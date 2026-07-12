@@ -1,0 +1,57 @@
+@media (max-width: 960px) {
+  .hero,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .site-header {
+    padding: 1rem 1rem;
+  }
+
+  .nav-toggle {
+    display: inline-block;
+  }
+
+  .site-nav {
+    position: absolute;
+    right: 1rem;
+    top: calc(100% + 0.6rem);
+    flex-direction: column;
+    padding: 0.8rem;
+    border-radius: 16px;
+    background: rgba(3, 8, 20, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: none;
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+
+  .hero {
+    padding-top: 3rem;
+  }
+
+  .hero-metrics,
+  .about-highlights,
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-bar,
+  .experience-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .section {
+    width: min(100% - 1.2rem, 1180px);
+  }
+}

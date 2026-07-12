@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'Sora';
+  src: local('Sora'), local('Sora-Regular'), url('https://fonts.gstatic.com/s/sora/v14/xn7gYHE41ni1AdIRggxSbN.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: local('Inter'), local('Inter-Regular'), url('https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMw.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}

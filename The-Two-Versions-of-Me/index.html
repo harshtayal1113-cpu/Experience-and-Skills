@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content=" Two Versions of Me is a cinematic portfolio for a multidisciplinary product designer and engineer." />
+    <meta name="theme-color" content="#04070c" />
+    <meta property="og:title" content="The Two Versions of Me" />
+    <meta property="og:description" content="A premium dark portfolio showcasing strategy, design, engineering, and secure digital experiences." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/portrait.svg" />
+    <title>The Two Versions of Me</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1220'/%3E%3Cpath d='M20 18h24l-8 28h-8l-8-28Z' fill='%23c8b6ff'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="assets/fonts/brand-font.css" />
+  </head>
+  <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="mouse-glow" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top">
+        <span class="brand-mark"></span>
+        <span>This is me, Harsh Tayal</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Cinematic product craft • system design • high-trust digital experiences</p>
+          <h1>
+            <span class="split-line">Welcome to The World</span>
+            <span class="split-line accent">Of Harsh Tayal</span>
+          </h1>
+          <p class="hero-text">
+            I take difficult Challenges, and deeply human digital products for ambitious teams that care about clarity, security, and emotion.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View work</a>
+            <a class="button button-ghost" href="#contact">Start a conversation</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>2+</strong>
+              <span>years of Video Editing experience</span>
+            </div>
+            <div>
+              <strong>100+</strong>
+              <span>Videos Edited</span>
+            </div>
+            <div>
+              <strong>99.9%</strong>
+              <span>Self Confidence</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-card glass-card">
+            <div class="hero-card-head">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="hero-card-body">
+              <div class="portrait-card">
+                <img src="assets/images/portrait.svg" alt="Abstract portrait illustration" />
+              </div>
+              <div class="terminal-card">
+                <div class="terminal-label">Secure access</div>
+                <div id="terminal-output" class="terminal-output" aria-live="polite"></div>
+                <div class="terminal-line">
+                  <span class="prompt">$</span>
+                  <span id="terminal-input" class="terminal-input"></span>
+                  <span class="terminal-cursor"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-bar reveal">
+        <span>Trusted by modern teams</span>
+        <div class="trust-list">
+          <span>Apple</span>
+          <span>Stripe</span>
+          <span>Awwwards</span>
+          <span>Notion</span>
+        </div>
+      </section>
+
+      <section id="about" class="section about-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Designing for clarity, trust, and Perfection.</h2>
+        </div>
+        <div class="about-content reveal">
+          <p>
+            My work lives at the intersection of product strategy, visual systems, and technology rigor. I craft experiences that feel effortless to the user and precise to the business.
+          </p>
+          <p>
+            I live between creative direction and technical execution, turning complex ideas into polished products with strong narrative and dependable performance.
+          </p>
+          <div class="about-highlights">
+            <div class="glass-card small-card">
+              <h3>Vision</h3>
+              <p>Bring calm confidence to ambitious interfaces.</p>
+            </div>
+            <div class="glass-card small-card">
+              <h3>Execution</h3>
+              <p>Design systems, video edits, and live-ready graphics.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Capabilities tuned for modern freelancing teams.</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="glass-card card reveal">
+            <h3>Strategy & systems</h3>
+            <p>Product thinking, UX architecture, and scalable design systems.</p>
+          </article>
+          <article class="glass-card card reveal">
+            <h3>Visual design</h3>
+            <p>Editorial layouts, cinematic motion, brand expression, and polished UI.</p>
+          </article>
+          <article class="glass-card card reveal">
+            <h3>Frontend engineering</h3>
+            <p>Semantic HTML, modular CSS, resilient JavaScript, and performance-first delivery.</p>
+          </article>
+          <article class="glass-card card reveal">
+            <h3>Security & trust</h3>
+            <p>Accessible flows, privacy-minded experiences, and secure product patterns.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work with a premium digital presence.</h2>
+        </div>
+        <div class="cards-grid projects-grid">
+          <article class="glass-card project-card reveal">
+            <img src="assets/images/project-aurora.svg" alt="Aurora platform dashboard preview" />
+            <div class="project-info">
+              <h3>Aurora OS</h3>
+              <p>Reimagined a B2B platform into a calm, high-trust experience used by global teams.</p>
+              <a href="#contact">See case study</a>
+            </div>
+          </article>
+          <article class="glass-card project-card reveal">
+            <img src="assets/images/project-signal.svg" alt="Signal analytics dashboard preview" />
+            <div class="project-info">
+              <h3>Signal Studio</h3>
+              <p>Designed a live analytics environment with cinematic motion and clear decision pathways.</p>
+              <a href="#contact">See case study</a>
+            </div>
+          </article>
+          <article class="glass-card project-card reveal">
+            <img src="assets/images/project-echo.svg" alt="Echo secure product preview" />
+            <div class="project-info">
+              <h3>Echo Identity</h3>
+              <p>Created a secure onboarding experience balancing compliance, clarity, and delight.</p>
+              <a href="#contact">See case study</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="timeline" class="section timeline-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Timeline</p>
+          <h2>A Journey designed by God.</h2>
+        </div>
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <span>2021</span>
+            <h3>Started In Class 6th</h3>
+          </div>
+          <div class="timeline-item">
+            <span>2022</span>
+            <h3>Keeping Forward</h3>
+          </div>
+          <div class="timeline-item">
+            <span>2025</span>
+            <h3>Became Confident In this FIeld</h3>
+          </div>
+          <div class="timeline-item">
+            <span>2026</span>
+            <h3>Shaping My Future</h3>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Started Studying about Cars & Vehicles and Technology .</h2>
+        </div>
+        <div class="experience-list">
+          <article class="glass-card experience-card reveal">
+            <div>
+              <h3>Car Reviewer </h3>
+              <p>Reviewed and analyzed various car models, providing detailed insights and recommendations.</p>
+            </div>
+          </article>
+          <article class="glass-card experience-card reveal">
+            <div>
+              <h3>Experiencing Technology</h3>
+              <p>Feeled it</p>
+            </div>
+          </article>
+          <article class="glass-card experience-card reveal">
+            <div>
+              <h3>Graphic Designer</h3>
+              <p>Created experimental projects</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s create something memorable and fascinating.</h2>
+        </div>
+        <div class="contact-grid reveal">
+          <form class="glass-card contact-form">
+            <label>
+              Name
+              <input type="text" placeholder="Harsh Tayal" />
+            </label>
+            <label>
+              Email
+              <input type="email" placeholder="xyz@domain.com" />
+            </label>
+            <label>
+              Project focus
+              <textarea rows="4" placeholder="Tell me about your vision, audience."></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Send inquiry</button>
+          </form>
+          <div class="glass-card contact-card">
+            <h3>Disclaimer</h3>
+            <p>This is just a Demo and experimental Website from Me.</p>
+            <ul>
+              <li>THis is a simple demo website.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Thank you for Reaching out my Website.</p>
+    </footer>
+
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
